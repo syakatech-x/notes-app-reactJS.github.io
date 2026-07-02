@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./NoteList.css";
 
 export default function NoteList({ notes, onEditedNote, onDeletedNote }) {
     const noteList = notes.map(note => {
@@ -28,7 +29,7 @@ function NoteItem({ note, onEditedNote, onDeletedNote }) {
         textContent = (
             <textarea
                 rows="6"
-                cols="35"
+                cols="28"
                 placeholder="Tulis idemu disini..."
                 value={note.text}
                 onChange={e => {

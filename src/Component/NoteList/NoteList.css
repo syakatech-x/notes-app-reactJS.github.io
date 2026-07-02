@@ -1,0 +1,28 @@
+.noteList {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+
+.noteItem {
+  margin: 4px 0;
+  padding: 4px;
+  min-height: 105px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #aaa;
+  border-sizing: border-box;
+  /* background-color: #ddd; */
+}
+
+.groupBtn {
+  height: 50px;
+  margin-left: auto;
+  margin-bottom: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
