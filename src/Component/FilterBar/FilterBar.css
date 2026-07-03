@@ -20,4 +20,8 @@
   font-size: 25px;
   font-weight: 600;
   text-align: center;
+  background-color: royalblue;
+  border: 2px solid royalblue;
+  border-radius: 2px;
+  color: #fff;
 }

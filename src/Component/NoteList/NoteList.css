@@ -1,28 +1,54 @@
 .noteList {
-  margin-top: 16px;
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  list-style-type: none;
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    list-style-type: none;
 }
 
 .noteItem {
-  margin: 4px 0;
-  padding: 4px;
-  min-height: 105px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border: 2px solid #aaa;
-  border-sizing: border-box;
-  /* background-color: #ddd; */
+    margin: 4px 0;
+    padding: 4px;
+    width: 100%;
+    min-height: 105px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border: 2px solid #aaa;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.noteItem p {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-right: 8px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
 .groupBtn {
-  height: 50px;
-  margin-left: auto;
-  margin-bottom: auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+    height: 75px;
+    margin-left: auto;
+    margin-bottom: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* background-color: #ddd; */
+}
+
+.groupBtn button {
+    height: 35px;
+    font-size: 15px;
+    border-radius: 2px;
+}
+
+.groupBtn .editBtn {
+    background-color: royalblue;
+    border: 2px solid royalblue;
+}
+
+.groupBtn .delBtn {
+    background-color: #ff3939;
+    border: 2px solid #ff3939;
 }
